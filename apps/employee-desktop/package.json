@@ -1,0 +1,34 @@
+{
+  "name": "@wfm/employee-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist-electron/main/index.js",
+  "scripts": {
+    "dev": "vite",
+    "build:renderer": "tsc -p tsconfig.renderer.json && vite build",
+    "build:electron": "tsc -p tsconfig.electron.json",
+    "build": "pnpm run build:renderer && pnpm run build:electron",
+    "typecheck": "tsc -p tsconfig.renderer.json --noEmit && tsc -p tsconfig.electron.json --noEmit",
+    "lint": "eslint electron src",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.49.4",
+    "@wfm/shared-types": "workspace:*",
+    "@wfm/time-engine": "workspace:*",
+    "@wfm/ui": "workspace:*",
+    "@wfm/validation": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.4",
+    "@types/react-dom": "19.1.2",
+    "@vitejs/plugin-react": "4.3.4",
+    "electron": "35.2.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "typescript": "5.8.3",
+    "vite": "6.3.5",
+    "vitest": "3.1.4"
+  }
+}

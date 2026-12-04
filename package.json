@@ -1,0 +1,30 @@
+{
+  "name": "workforce-management-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Workforce Management & Time Tracking System (Stage 1 Secure Foundation)",
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev:admin": "pnpm --filter @wfm/admin-web dev",
+    "dev:desktop": "pnpm --filter @wfm/employee-desktop dev",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "test:rls": "pnpm --filter @wfm/supabase-tests test",
+    "build": "turbo run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.1",
+    "@types/node": "22.15.3",
+    "eslint": "9.39.1",
+    "globals": "16.0.0",
+    "turbo": "2.5.4",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.31.1",
+    "vitest": "3.1.4"
+  }
+}
