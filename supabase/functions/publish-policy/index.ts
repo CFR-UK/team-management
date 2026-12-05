@@ -1,4 +1,4 @@
-import { PublishPolicySchema } from '../../../packages/validation/src/index.ts';
+import { PublishPolicySchema } from '@wfm/validation';
 import {
   createServiceClient,
   requireAuthenticatedCaller,

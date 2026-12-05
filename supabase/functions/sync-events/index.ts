@@ -1,4 +1,4 @@
-import { SyncEventsRequestSchema } from '../../../packages/validation/src/index.ts';
+import { SyncEventsRequestSchema } from '@wfm/validation';
 import { createServiceClient, requireAuthenticatedCaller } from '../_shared/auth.ts';
 import { corsHeaders, jsonResponse } from '../_shared/cors.ts';
 import { processSyncBatch, type SyncStateStore } from './processor.ts';

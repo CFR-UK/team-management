@@ -1,5 +1,5 @@
-import { authorizeEvidenceView } from '../get-evidence-view-url/policy.js';
-import type { Role } from '../manage-user/policy.js';
+import { authorizeEvidenceView } from '../get-evidence-view-url/policy.ts';
+import type { Role } from '../manage-user/policy.ts';
 
 export function authorizeVerificationReviewAction(params: {
   callerId: string;

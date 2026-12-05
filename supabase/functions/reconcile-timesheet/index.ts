@@ -1,5 +1,5 @@
-import { reconcileEmployeePeriodTotals } from '../../../packages/time-engine/src/reports.ts';
-import { ReconcileTimesheetActionSchema } from '../../../packages/validation/src/index.ts';
+import { reconcileEmployeePeriodTotals } from '@wfm/time-engine/reports';
+import { ReconcileTimesheetActionSchema } from '@wfm/validation';
 import {
   createServiceClient,
   requireAuthenticatedCaller,

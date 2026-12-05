@@ -1,4 +1,4 @@
-import { RegisterDeviceSchema } from '../../../packages/validation/src/index.ts';
+import { RegisterDeviceSchema } from '@wfm/validation';
 import {
   createServiceClient,
   requireAuthenticatedCaller,

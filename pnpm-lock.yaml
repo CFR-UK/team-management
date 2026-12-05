@@ -181,6 +181,9 @@ importers:
 
   supabase/tests:
     dependencies:
+      '@wfm/shared-types':
+        specifier: workspace:*
+        version: link:../../packages/shared-types
       pg:
         specifier: 8.14.1
         version: 8.14.1

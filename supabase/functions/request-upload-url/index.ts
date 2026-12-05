@@ -1,4 +1,4 @@
-import { RequestUploadUrlSchema } from '../../../packages/validation/src/index.ts';
+import { RequestUploadUrlSchema } from '@wfm/validation';
 import { createServiceClient, requireAuthenticatedCaller } from '../_shared/auth.ts';
 import { corsHeaders, jsonResponse } from '../_shared/cors.ts';
 import { authorizeEvidenceUploadRequest, computeDeleteAfterIso } from './policy.ts';

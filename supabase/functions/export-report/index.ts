@@ -1,8 +1,8 @@
 import {
   buildMvpReportRows,
   serializeReportCsv,
-} from '../../../packages/time-engine/src/reports.ts';
-import { ExportReportRequestSchema } from '../../../packages/validation/src/index.ts';
+} from '@wfm/time-engine/reports';
+import { ExportReportRequestSchema } from '@wfm/validation';
 import {
   createServiceClient,
   requireAuthenticatedCaller,

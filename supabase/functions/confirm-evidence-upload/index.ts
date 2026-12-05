@@ -1,4 +1,4 @@
-import { ConfirmEvidenceUploadSchema } from '../../../packages/validation/src/index.ts';
+import { ConfirmEvidenceUploadSchema } from '@wfm/validation';
 import { createServiceClient, requireAuthenticatedCaller } from '../_shared/auth.ts';
 import { corsHeaders, jsonResponse } from '../_shared/cors.ts';
 

@@ -1,4 +1,4 @@
-import { GetEvidenceViewUrlSchema } from '../../../packages/validation/src/index.ts';
+import { GetEvidenceViewUrlSchema } from '@wfm/validation';
 import {
   createServiceClient,
   requireAuthenticatedCaller,

@@ -1,4 +1,4 @@
-import { SubmitVerificationReviewSchema } from '../../../packages/validation/src/index.ts';
+import { SubmitVerificationReviewSchema } from '@wfm/validation';
 import {
   createServiceClient,
   requireAuthenticatedCaller,

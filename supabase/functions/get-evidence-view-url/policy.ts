@@ -1,4 +1,4 @@
-import type { Role } from '../manage-user/policy.js';
+import type { Role } from '../manage-user/policy.ts';
 
 export function authorizeEvidenceView(params: {
   callerId: string;

@@ -1,0 +1,9 @@
+{
+  "imports": {
+    "@wfm/shared-types": "../../packages/shared-types/dist/index.js",
+    "@wfm/validation": "../../packages/validation/dist/index.js",
+    "@wfm/time-engine": "../../packages/time-engine/dist/index.js",
+    "@wfm/time-engine/reports": "../../packages/time-engine/dist/reports.js",
+    "zod": "https://esm.sh/zod@3.24.4"
+  }
+}

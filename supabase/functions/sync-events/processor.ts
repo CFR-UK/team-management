@@ -6,7 +6,7 @@ import type {
   TaskTimeEntry,
   WorkMode,
   WorkSession,
-} from '../../../packages/shared-types/src/index.js';
+} from '../../../packages/shared-types/src/index.ts';
 
 export interface SyncStateStore {
   findEventByIdempotency(employeeId: string, key: string): Promise<{
